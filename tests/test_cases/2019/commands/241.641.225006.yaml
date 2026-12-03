@@ -1,6 +1,21 @@
 command_id: 241.641.225006
 test_cases:
 - expected_values:
+    SIERRA1500_TP_FR_BCM: 217.25
+  response: 641056250060D94
+- expected_values:
+    SIERRA1500_TP_FR_BCM: 220
+  response: 641056250060DC0
+- expected_values:
+    SIERRA1500_TP_FR_BCM: 222.75
+  response: 641056250060DEC
+- expected_values:
+    SIERRA1500_TP_FR_BCM: 225.5
+  response: '641056250060E18'
+- expected_values:
+    SIERRA1500_TP_FR_BCM: 228.25
+  response: '641056250060E44'
+- expected_values:
     SIERRA1500_TP_FR_BCM: 231
   response: '641056250060E70'
 - expected_values:
