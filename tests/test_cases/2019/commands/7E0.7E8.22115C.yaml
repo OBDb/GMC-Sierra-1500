@@ -24,3 +24,9 @@ test_cases:
 - expected_values:
     SIERRA1500_EOP: 43.2
   response: 7E80462115C6C
+- expected_values:
+    SIERRA1500_EOP: 45
+  response: 7E80462115C6F
+- expected_values:
+    SIERRA1500_EOP: 45.6
+  response: 7E80462115C70

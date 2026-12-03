@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     SIERRA1500_TID_RR: 1365960965
   response: 64107624007516AE905
+- expected_values:
+    SIERRA1500_TID_RR: 2155631278
+  response: 64107624007807C52AE
