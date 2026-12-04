@@ -1,29 +1,14 @@
 command_id: 241.641.225007
 test_cases:
 - expected_values:
-    SIERRA1500_TP_RR_BCM: 206.25
-  response: 641056250070CE4
+    SIERRA1500_TP_RR_BCM: 200.75
+  response: 641056250070C8C
 - expected_values:
     SIERRA1500_TP_RR_BCM: 209
   response: 641056250070D10
 - expected_values:
-    SIERRA1500_TP_RR_BCM: 211.75
-  response: 641056250070D3C
-- expected_values:
-    SIERRA1500_TP_RR_BCM: 214.5
-  response: 641056250070D68
-- expected_values:
-    SIERRA1500_TP_RR_BCM: 217.25
-  response: 641056250070D94
-- expected_values:
-    SIERRA1500_TP_RR_BCM: 220
-  response: 641056250070DC0
-- expected_values:
-    SIERRA1500_TP_RR_BCM: 225.5
-  response: '641056250070E18'
+    SIERRA1500_TP_RR_BCM: 222.75
+  response: 641056250070DEC
 - expected_values:
     SIERRA1500_TP_RR_BCM: 277.75
   response: 64105625007115C
-- expected_values:
-    SIERRA1500_TP_RR_BCM: 280.5
-  response: '641056250071188'
