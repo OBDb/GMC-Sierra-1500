@@ -1,0 +1,11 @@
+command_id: 7E2.7EA.221942
+test_cases:
+- expected_values:
+    SIERRA1500_OUTPUT_SHFT_SPD: 0
+  response: 7EA056219420000
+- expected_values:
+    SIERRA1500_OUTPUT_SHFT_SPD: 8
+  response: 7EA0562194220FF
+- expected_values:
+    SIERRA1500_OUTPUT_SHFT_SPD: 23.25
+  response: 7EA056219425D12
