@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222434
+test_cases:
+- expected_values:
+    SIERRA1500_ECM_AXLE_TQ_DRIVER_REQ: -310
+  response: 7E80562243456D0
+- expected_values:
+    SIERRA1500_ECM_AXLE_TQ_DRIVER_REQ: -262
+  response: '7E8056224345700'
+- expected_values:
+    SIERRA1500_ECM_AXLE_TQ_DRIVER_REQ: 1014
+  response: 7E8056224345BFC
+- expected_values:
+    SIERRA1500_ECM_AXLE_TQ_DRIVER_REQ: 2227
+  response: 7E80562243460B9
