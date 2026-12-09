@@ -1,0 +1,14 @@
+command_id: 7E2.7EA.2219A1
+test_cases:
+- expected_values:
+    SIERRA1500_GEAR_RAT: 54
+  response: 7EA046219A136
+- expected_values:
+    SIERRA1500_GEAR_RAT: 81
+  response: 7EA046219A151
+- expected_values:
+    SIERRA1500_GEAR_RAT: 244
+  response: 7EA046219A1F4
+- expected_values:
+    SIERRA1500_GEAR_RAT: 255
+  response: 7EA046219A1FF

@@ -1,0 +1,26 @@
+command_id: 7E2.7EA.222862
+test_cases:
+- expected_values:
+    SIERRA1500_TRANS_P: 6400
+  response: 7EA056228621900
+- expected_values:
+    SIERRA1500_TRANS_P: 7165
+  response: 7EA056228621BFD
+- expected_values:
+    SIERRA1500_TRANS_P: 7270
+  response: 7EA056228621C66
+- expected_values:
+    SIERRA1500_TRANS_P: 8606
+  response: 7EA05622862219E
+- expected_values:
+    SIERRA1500_TRANS_P: 8653
+  response: 7EA0562286221CD
+- expected_values:
+    SIERRA1500_TRANS_P: 9600
+  response: 7EA056228622580
+- expected_values:
+    SIERRA1500_TRANS_P: 11264
+  response: 7EA056228622C00
+- expected_values:
+    SIERRA1500_TRANS_P: 20793
+  response: 7EA056228625139
