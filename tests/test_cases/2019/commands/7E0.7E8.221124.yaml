@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     SIERRA1500_ECM_BRAKE_PEDAL_POS: 221
   response: 7E804621124DD
+- expected_values:
+    SIERRA1500_ECM_BRAKE_PEDAL_POS: 253
+  response: 7E804621124FD
