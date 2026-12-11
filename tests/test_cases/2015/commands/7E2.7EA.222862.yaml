@@ -1,0 +1,5 @@
+command_id: 7E2.7EA.222862
+test_cases:
+- expected_values:
+    SIERRA1500_TRANS_P: 10221
+  response: 7EA0562286227ED
