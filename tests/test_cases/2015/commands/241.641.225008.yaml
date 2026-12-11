@@ -1,8 +1,8 @@
 command_id: 241.641.225008
 test_cases:
 - expected_values:
-    SIERRA1500_TP_RL_BCM: 250.25
-  response: 641056250080FA4
+    SIERRA1500_TP_RL_BCM: 247.5
+  response: 641056250080F78
 - expected_values:
     SIERRA1500_TP_RL_BCM: 255.75
   response: 641056250080FFC
