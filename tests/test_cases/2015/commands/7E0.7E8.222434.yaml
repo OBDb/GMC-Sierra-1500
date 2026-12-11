@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222434
+test_cases:
+- expected_values:
+    SIERRA1500_ECM_AXLE_TQ_DRIVER_REQ: 1281
+  response: 7E8056224345D07
