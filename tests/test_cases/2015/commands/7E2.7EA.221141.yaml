@@ -1,6 +1,12 @@
 command_id: 7E2.7EA.221141
 test_cases:
 - expected_values:
+    SIERRA1500_IGN_V: 14.3
+  response: 7EA046211418F
+- expected_values:
+    SIERRA1500_IGN_V: 14.4
+  response: 7EA0462114190
+- expected_values:
     SIERRA1500_IGN_V: 14.7
   response: 7EA0462114193
 - expected_values:

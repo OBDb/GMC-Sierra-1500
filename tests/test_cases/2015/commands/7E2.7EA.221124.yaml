@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     SIERRA1500_BRAKE_PEDAL_POS: 0
   response: 7EA0462112400
+- expected_values:
+    SIERRA1500_BRAKE_PEDAL_POS: 8
+  response: 7EA0462112408
