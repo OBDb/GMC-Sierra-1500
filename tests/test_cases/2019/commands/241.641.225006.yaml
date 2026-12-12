@@ -4,11 +4,8 @@ test_cases:
     SIERRA1500_TP_FR_BCM: 181.5
   response: 641056250060B58
 - expected_values:
-    SIERRA1500_TP_FR_BCM: 192.5
-  response: 641056250060C08
-- expected_values:
     SIERRA1500_TP_FR_BCM: 239.25
   response: 641056250060EF4
 - expected_values:
-    SIERRA1500_TP_FR_BCM: 275
-  response: '641056250061130'
+    SIERRA1500_TP_FR_BCM: 272.25
+  response: '641056250061104'
