@@ -1,6 +1,86 @@
 command_id: 7E0.016D
 test_cases:
 - expected_values:
+    FRP_A: 190
+    FRP_A_CMD: 0
+    FRP_A_CMD_SUP: 1
+    FRP_A_SUP: 1
+    FRP_B: 220
+    FRP_B_CMD: 0
+    FRP_B_CMD_SUP: 0
+    FRP_B_SUP: 1
+    FRT_A: -40
+    FRT_A_SUP: 0
+    FRT_B: -40
+    FRT_B_SUP: 0
+  response: |-
+    7E8100D416D13000000
+    7E82113000000001600
+- expected_values:
+    FRP_A: 280
+    FRP_A_CMD: 0
+    FRP_A_CMD_SUP: 1
+    FRP_A_SUP: 1
+    FRP_B: 310
+    FRP_B_CMD: 0
+    FRP_B_CMD_SUP: 0
+    FRP_B_SUP: 1
+    FRT_A: -40
+    FRT_A_SUP: 0
+    FRT_B: -40
+    FRT_B_SUP: 0
+  response: |-
+    7E8100D416D13000000
+    7E8211C000000001F00
+- expected_values:
+    FRP_A: 290
+    FRP_A_CMD: 0
+    FRP_A_CMD_SUP: 1
+    FRP_A_SUP: 1
+    FRP_B: 320
+    FRP_B_CMD: 0
+    FRP_B_CMD_SUP: 0
+    FRP_B_SUP: 1
+    FRT_A: -40
+    FRT_A_SUP: 0
+    FRT_B: -40
+    FRT_B_SUP: 0
+  response: |-
+    7E8100D416D13000000
+    7E8211D000000002000
+- expected_values:
+    FRP_A: 310
+    FRP_A_CMD: 0
+    FRP_A_CMD_SUP: 1
+    FRP_A_SUP: 1
+    FRP_B: 350
+    FRP_B_CMD: 0
+    FRP_B_CMD_SUP: 0
+    FRP_B_SUP: 1
+    FRT_A: -40
+    FRT_A_SUP: 0
+    FRT_B: -40
+    FRT_B_SUP: 0
+  response: |-
+    7E8100D416D13000000
+    7E8211F000000002300
+- expected_values:
+    FRP_A: 330
+    FRP_A_CMD: 0
+    FRP_A_CMD_SUP: 1
+    FRP_A_SUP: 1
+    FRP_B: 360
+    FRP_B_CMD: 0
+    FRP_B_CMD_SUP: 0
+    FRP_B_SUP: 1
+    FRT_A: -40
+    FRT_A_SUP: 0
+    FRT_B: -40
+    FRT_B_SUP: 0
+  response: |-
+    7E8100D416D13000000
+    7E82121000000002400
+- expected_values:
     FRP_A: 9840
     FRP_A_CMD: 11690
     FRP_A_CMD_SUP: 1
