@@ -1,0 +1,20 @@
+command_id: DA18.2AF118.221991|fc=1,c=14
+test_cases:
+- expected_values:
+    SIERRA1500_TC_SLIP_VSS: 1.875
+  response: 142AF11805621991000F
+- expected_values:
+    SIERRA1500_TC_SLIP_VSS: 5.625
+  response: 142AF11805621991002D
+- expected_values:
+    SIERRA1500_TC_SLIP_VSS: 14.5
+  response: 142AF118056219910074
+- expected_values:
+    SIERRA1500_TC_SLIP_VSS: 29.375
+  response: 142AF1180562199100EB
+- expected_values:
+    SIERRA1500_TC_SLIP_VSS: 45.25
+  response: 142AF11805621991016A
+- expected_values:
+    SIERRA1500_TC_SLIP_VSS: 393.125
+  response: 142AF118056219910C49

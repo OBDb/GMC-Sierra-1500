@@ -1,0 +1,20 @@
+command_id: DA18.2AF118.221940|fc=1,c=14
+test_cases:
+- expected_values:
+    SIERRA1500_TFT: 42
+  response: 142AF1180462194052
+- expected_values:
+    SIERRA1500_TFT: 50
+  response: 142AF118046219405A
+- expected_values:
+    SIERRA1500_TFT: 57
+  response: 142AF1180462194061
+- expected_values:
+    SIERRA1500_TFT: 61
+  response: 142AF1180462194065
+- expected_values:
+    SIERRA1500_TFT: 63
+  response: 142AF1180462194067
+- expected_values:
+    SIERRA1500_TFT: 66
+  response: 142AF118046219406A

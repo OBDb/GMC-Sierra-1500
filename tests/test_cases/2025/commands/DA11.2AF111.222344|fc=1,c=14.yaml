@@ -1,0 +1,26 @@
+command_id: DA11.2AF111.222344|fc=1,c=14
+test_cases:
+- expected_values:
+    SIERRA1500_EOP_ABS_2: 96
+  response: 142AF1110462234418
+- expected_values:
+    SIERRA1500_EOP_ABS_2: 220
+  response: 142AF1110462234437
+- expected_values:
+    SIERRA1500_EOP_ABS_2: 408
+  response: 142AF1110462234466
+- expected_values:
+    SIERRA1500_EOP_ABS_2: 416
+  response: 142AF1110462234468
+- expected_values:
+    SIERRA1500_EOP_ABS_2: 424
+  response: 142AF111046223446A
+- expected_values:
+    SIERRA1500_EOP_ABS_2: 464
+  response: 142AF1110462234474
+- expected_values:
+    SIERRA1500_EOP_ABS_2: 548
+  response: 142AF1110462234489
+- expected_values:
+    SIERRA1500_EOP_ABS_2: 552
+  response: 142AF111046223448A

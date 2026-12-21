@@ -1,0 +1,26 @@
+command_id: DA11.2AF111.220010|fc=1,c=14
+test_cases:
+- expected_values:
+    SIERRA1500_MAF_DA11: 0
+  response: 142AF111056200100000
+- expected_values:
+    SIERRA1500_MAF_DA11: 1.42
+  response: 142AF11105620010008E
+- expected_values:
+    SIERRA1500_MAF_DA11: 14.98
+  response: 142AF1110562001005DA
+- expected_values:
+    SIERRA1500_MAF_DA11: 27.77
+  response: 142AF111056200100AD9
+- expected_values:
+    SIERRA1500_MAF_DA11: 33.29
+  response: 142AF111056200100D01
+- expected_values:
+    SIERRA1500_MAF_DA11: 36.01
+  response: 142AF111056200100E11
+- expected_values:
+    SIERRA1500_MAF_DA11: 38.2
+  response: 142AF111056200100EEC
+- expected_values:
+    SIERRA1500_MAF_DA11: 62.5
+  response: 142AF11105620010186A
