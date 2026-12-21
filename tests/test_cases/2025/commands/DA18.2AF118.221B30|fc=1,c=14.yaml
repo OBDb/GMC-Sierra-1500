@@ -1,0 +1,11 @@
+command_id: DA18.2AF118.221B30|fc=1,c=14
+test_cases:
+- expected_values:
+    SIERRA1500_CURRENT_GEAR: 6
+  response: 142AF11804621B3009
+- expected_values:
+    SIERRA1500_CURRENT_GEAR: 7
+  response: 142AF11804621B300A
+- expected_values:
+    SIERRA1500_CURRENT_GEAR: 10
+  response: 142AF11804621B300D

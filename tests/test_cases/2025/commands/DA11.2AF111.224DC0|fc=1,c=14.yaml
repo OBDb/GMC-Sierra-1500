@@ -1,0 +1,8 @@
+command_id: DA11.2AF111.224DC0|fc=1,c=14
+test_cases:
+- expected_values:
+    SIERRA1500_EO_LIFE_REMAINING: 63.92157
+  response: 142AF11104624DC0A3
+- expected_values:
+    SIERRA1500_EO_LIFE_REMAINING: 64.31373
+  response: 142AF11104624DC0A4
