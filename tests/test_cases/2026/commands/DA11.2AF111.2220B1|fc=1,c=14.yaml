@@ -1,0 +1,5 @@
+command_id: DA11.2AF111.2220B1|fc=1,c=14
+test_cases:
+- expected_values:
+    SIERRA1500_FUEL_INJ_CYL_6: 0
+  response: 142AF111056220B10000

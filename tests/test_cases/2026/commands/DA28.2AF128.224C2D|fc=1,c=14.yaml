@@ -1,0 +1,5 @@
+command_id: DA28.2AF128.224C2D|fc=1,c=14
+test_cases:
+- expected_values:
+    SIERRA1500_STEER_ANGLE: 11.374
+  response: 142AF12805624C2D0205

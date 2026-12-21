@@ -1,0 +1,5 @@
+command_id: DA1A.22448F|fc=1,c=14
+test_cases:
+- expected_values:
+    SIERRA1500_ODO: 17593.23438
+  response: 142AF11A0762448F00112E4F

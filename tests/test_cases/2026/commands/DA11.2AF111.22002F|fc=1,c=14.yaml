@@ -1,0 +1,5 @@
+command_id: DA11.2AF111.22002F|fc=1,c=14
+test_cases:
+- expected_values:
+    SIERRA1500_FLI_DA11: 42.7451
+  response: 142AF1110462002F6D
