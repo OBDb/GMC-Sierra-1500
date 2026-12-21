@@ -4,8 +4,8 @@ test_cases:
     SIERRA1500_LAT_G: 0
   response: 142AF12805624C2F0000
 - expected_values:
-    SIERRA1500_LAT_G: -0.14017
-  response: 142AF12805624C2FFFA8
+    SIERRA1500_LAT_G: -0.29945
+  response: 142AF12805624C2FFF44
 - expected_values:
     SIERRA1500_LAT_G: -0.00637
   response: 142AF12805624C2FFFFC
