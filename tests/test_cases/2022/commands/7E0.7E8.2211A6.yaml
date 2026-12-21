@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211A6
+test_cases:
+- expected_values:
+    SIERRA1500_KNOCK_RETARD: 0
+  response: 7E8046211A600
+- expected_values:
+    SIERRA1500_KNOCK_RETARD: 22
+  response: 7E8046211A664

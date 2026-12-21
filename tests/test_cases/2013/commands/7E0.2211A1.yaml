@@ -1,0 +1,14 @@
+command_id: 7E0.2211A1
+test_cases:
+- expected_values:
+    SIERRA1500_RUNTM: 25
+  response: 7E8056211A10019
+- expected_values:
+    SIERRA1500_RUNTM: 768
+  response: 7E8056211A10300
+- expected_values:
+    SIERRA1500_RUNTM: 3837
+  response: 7E8056211A10EFD
+- expected_values:
+    SIERRA1500_RUNTM: 6480
+  response: 7E8056211A11950

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22005E|fc=1
+test_cases:
+- expected_values:
+    SIERRA1500_FUEL_RATE: 0
+  response: 7E80562005E0000
+- expected_values:
+    SIERRA1500_FUEL_RATE: 12.75
+  response: 7E80562005E00FF
+- expected_values:
+    SIERRA1500_FUEL_RATE: 54.55
+  response: 7E80562005E0443

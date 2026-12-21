@@ -1,0 +1,11 @@
+command_id: 7E2.7EA.221991|fc=1
+test_cases:
+- expected_values:
+    SIERRA1500_TC_SLIP_VSS_7E2: 0
+  response: 7EA056219910000
+- expected_values:
+    SIERRA1500_TC_SLIP_VSS_7E2: 159.875
+  response: 7EA0562199104FF
+- expected_values:
+    SIERRA1500_TC_SLIP_VSS_7E2: -31.625
+  response: 7EA05621991FF03

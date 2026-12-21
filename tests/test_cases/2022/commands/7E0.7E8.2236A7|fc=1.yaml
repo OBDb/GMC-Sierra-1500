@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2236A7|fc=1
+test_cases:
+- expected_values:
+    SIERRA1500_AIRFILT_LIFE: 70
+  response: 7E8056236A74610
+- expected_values:
+    SIERRA1500_AIRFILT_LIFE: 75
+  response: 7E8056236A74B10

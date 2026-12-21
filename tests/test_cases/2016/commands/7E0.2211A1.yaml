@@ -1,0 +1,32 @@
+command_id: 7E0.2211A1
+test_cases:
+- expected_values:
+    SIERRA1500_RUNTM: 0
+  response: 7E8056211A10000
+- expected_values:
+    SIERRA1500_RUNTM: 1887
+  response: 7E8056211A1075F
+- expected_values:
+    SIERRA1500_RUNTM: 1934
+  response: 7E8056211A1078E
+- expected_values:
+    SIERRA1500_RUNTM: 1965
+  response: 7E8056211A107AD
+- expected_values:
+    SIERRA1500_RUNTM: 1995
+  response: 7E8056211A107CB
+- expected_values:
+    SIERRA1500_RUNTM: 2030
+  response: 7E8056211A107EE
+- expected_values:
+    SIERRA1500_RUNTM: 2060
+  response: 7E8056211A1080C
+- expected_values:
+    SIERRA1500_RUNTM: 2085
+  response: 7E8056211A10825
+- expected_values:
+    SIERRA1500_RUNTM: 2133
+  response: 7E8056211A10855
+- expected_values:
+    SIERRA1500_RUNTM: 2165
+  response: 7E8056211A10875
