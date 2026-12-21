@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.22239B
+test_cases:
+- expected_values:
+    SIERRA1500_ACTIVE_GRILLE_COLD_T: 0
+  response: 7E80462239B00
+- expected_values:
+    SIERRA1500_ACTIVE_GRILLE_COLD_T: 16
+  response: 7E80462239B10
+- expected_values:
+    SIERRA1500_ACTIVE_GRILLE_COLD_T: 24
+  response: 7E80462239B18
+- expected_values:
+    SIERRA1500_ACTIVE_GRILLE_COLD_T: 130
+  response: 7E80462239B82
+- expected_values:
+    SIERRA1500_ACTIVE_GRILLE_COLD_T: 134
+  response: 7E80462239B86
+- expected_values:
+    SIERRA1500_ACTIVE_GRILLE_COLD_T: 138
+  response: 7E80462239B8A
+- expected_values:
+    SIERRA1500_ACTIVE_GRILLE_COLD_T: 146
+  response: 7E80462239B92
+- expected_values:
+    SIERRA1500_ACTIVE_GRILLE_COLD_T: 154
+  response: 7E80462239B9A

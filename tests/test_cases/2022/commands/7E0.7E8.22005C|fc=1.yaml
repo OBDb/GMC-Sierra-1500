@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22005C|fc=1
+test_cases:
+- expected_values:
+    SIERRA1500_EOT_7E0: 13
+  response: 7E80462005C35
+- expected_values:
+    SIERRA1500_EOT_7E0: 105
+  response: 7E80462005C91

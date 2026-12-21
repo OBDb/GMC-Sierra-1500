@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221202
+test_cases:
+- expected_values:
+    SIERRA1500_MIS_HISTORY_2: 0
+  response: '7E8056212020000'
+- expected_values:
+    SIERRA1500_MIS_HISTORY_2: 1
+  response: '7E8056212020001'
+- expected_values:
+    SIERRA1500_MIS_HISTORY_2: 2
+  response: '7E8056212020002'
+- expected_values:
+    SIERRA1500_MIS_HISTORY_2: 3
+  response: '7E8056212020003'
+- expected_values:
+    SIERRA1500_MIS_HISTORY_2: 4
+  response: '7E8056212020004'
