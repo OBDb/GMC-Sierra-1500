@@ -1,0 +1,5 @@
+command_id: DA28.2AF128.224C30|fc=1,c=14
+test_cases:
+- expected_values:
+    SIERRA1500_LNG_G: -0.02548
+  response: 142AF12805624C30FFF0
