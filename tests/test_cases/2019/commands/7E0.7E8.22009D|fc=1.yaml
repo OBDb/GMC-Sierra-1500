@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22009D|fc=1
+test_cases:
+- expected_values:
+    SIERRA1500_TOTAL_FUEL_CONSUMPTION_RATE_7E0: 0.6
+  response: 7E80762009D001E001E

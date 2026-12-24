@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221940
+test_cases:
+- expected_values:
+    SIERRA1500_ATF_T_VAR_1: 47
+  response: '7E80462194057'
+- expected_values:
+    SIERRA1500_ATF_T_VAR_1: 49
+  response: '7E80462194059'
+- expected_values:
+    SIERRA1500_ATF_T_VAR_1: 50
+  response: 7E8046219405A
+- expected_values:
+    SIERRA1500_ATF_T_VAR_1: 51
+  response: 7E8046219405B
+- expected_values:
+    SIERRA1500_ATF_T_VAR_1: 52
+  response: 7E8046219405C
+- expected_values:
+    SIERRA1500_ATF_T_VAR_1: 53
+  response: 7E8046219405D
+- expected_values:
+    SIERRA1500_ATF_T_VAR_1: 54
+  response: 7E8046219405E
+- expected_values:
+    SIERRA1500_ATF_T_VAR_1: 55
+  response: 7E8046219405F
+- expected_values:
+    SIERRA1500_ATF_T_VAR_1: 56
+  response: '7E80462194060'

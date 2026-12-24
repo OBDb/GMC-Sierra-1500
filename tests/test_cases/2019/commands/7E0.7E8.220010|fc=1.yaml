@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220010|fc=1
+test_cases:
+- expected_values:
+    SIERRA1500_MAF: 12.39
+  response: 7E80562001004D7

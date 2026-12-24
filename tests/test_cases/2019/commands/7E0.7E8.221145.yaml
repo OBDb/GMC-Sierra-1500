@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221145
+test_cases:
+- expected_values:
+    SIERRA1500_HEATED_OXYGEN_SENS: 0
+  response: '7E80462114500'
+- expected_values:
+    SIERRA1500_HEATED_OXYGEN_SENS: 14
+  response: 7E8046211450E
+- expected_values:
+    SIERRA1500_HEATED_OXYGEN_SENS: 15
+  response: 7E8046211450F
+- expected_values:
+    SIERRA1500_HEATED_OXYGEN_SENS: 38
+  response: '7E80462114526'
+- expected_values:
+    SIERRA1500_HEATED_OXYGEN_SENS: 65
+  response: '7E80462114541'
+- expected_values:
+    SIERRA1500_HEATED_OXYGEN_SENS: 68
+  response: '7E80462114544'
+- expected_values:
+    SIERRA1500_HEATED_OXYGEN_SENS: 173
+  response: 7E804621145AD
+- expected_values:
+    SIERRA1500_HEATED_OXYGEN_SENS: 192
+  response: 7E804621145C0
+- expected_values:
+    SIERRA1500_HEATED_OXYGEN_SENS: 202
+  response: 7E804621145CA
+- expected_values:
+    SIERRA1500_HEATED_OXYGEN_SENS: 207
+  response: 7E804621145CF
