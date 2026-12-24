@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2212C3
+test_cases:
+- expected_values:
+    SIERRA1500_INJECTOR_DUTY_CYCLE_BANK_1: 0
+  response: 7E8056212C30000
+- expected_values:
+    SIERRA1500_INJECTOR_DUTY_CYCLE_BANK_1: 0.525
+  response: 7E8056212C30023
+- expected_values:
+    SIERRA1500_INJECTOR_DUTY_CYCLE_BANK_1: 0.96
+  response: 7E8056212C30040
+- expected_values:
+    SIERRA1500_INJECTOR_DUTY_CYCLE_BANK_1: 0.99
+  response: 7E8056212C30042
+- expected_values:
+    SIERRA1500_INJECTOR_DUTY_CYCLE_BANK_1: 1.155
+  response: 7E8056212C3004D
+- expected_values:
+    SIERRA1500_INJECTOR_DUTY_CYCLE_BANK_1: 1.425
+  response: 7E8056212C3005F
+- expected_values:
+    SIERRA1500_INJECTOR_DUTY_CYCLE_BANK_1: 1.47
+  response: 7E8056212C30062
+- expected_values:
+    SIERRA1500_INJECTOR_DUTY_CYCLE_BANK_1: 1.68
+  response: 7E8056212C30070

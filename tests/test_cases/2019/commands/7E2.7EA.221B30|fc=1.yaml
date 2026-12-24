@@ -1,0 +1,5 @@
+command_id: 7E2.7EA.221B30|fc=1
+test_cases:
+- expected_values:
+    SIERRA1500_CURRENT_GEAR_7E2: 2
+  response: 7EA04621B3005

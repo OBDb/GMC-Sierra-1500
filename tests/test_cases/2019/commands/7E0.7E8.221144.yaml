@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221144
+test_cases:
+- expected_values:
+    SIERRA1500_CABIN_AC_HIGH_SIDE_V: 0.76
+  response: '7E80462114426'
+- expected_values:
+    SIERRA1500_CABIN_AC_HIGH_SIDE_V: 0.78
+  response: '7E80462114427'
+- expected_values:
+    SIERRA1500_CABIN_AC_HIGH_SIDE_V: 0.8
+  response: '7E80462114428'
+- expected_values:
+    SIERRA1500_CABIN_AC_HIGH_SIDE_V: 0.82
+  response: '7E80462114429'
+- expected_values:
+    SIERRA1500_CABIN_AC_HIGH_SIDE_V: 0.84
+  response: 7E8046211442A
+- expected_values:
+    SIERRA1500_CABIN_AC_HIGH_SIDE_V: 0.92
+  response: 7E8046211442E
+- expected_values:
+    SIERRA1500_CABIN_AC_HIGH_SIDE_V: 1
+  response: '7E80462114432'
+- expected_values:
+    SIERRA1500_CABIN_AC_HIGH_SIDE_V: 1.6
+  response: '7E80462114450'
