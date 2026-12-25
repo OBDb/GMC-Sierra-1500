@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     SIERRA1500_TF_T_FLTED_7E2: 48
   response: 7EA0462295A58
+- expected_values:
+    SIERRA1500_TF_T_FLTED_7E2: 73
+  response: 7EA0462295A71

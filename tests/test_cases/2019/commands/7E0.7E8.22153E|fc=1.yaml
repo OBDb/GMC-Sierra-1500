@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     SIERRA1500_EOT_DA11: 58
   response: 7E80462153E62
+- expected_values:
+    SIERRA1500_EOT_DA11: 74
+  response: 7E80462153E72

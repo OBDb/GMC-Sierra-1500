@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     SIERRA1500_MIS_HISTORY_6: 1
   response: 7E8056211F90001
+- expected_values:
+    SIERRA1500_MIS_HISTORY_6: 2
+  response: 7E8056211F90002
