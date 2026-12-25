@@ -1,5 +1,8 @@
 command_id: 7E2.7EA.221941
 test_cases:
 - expected_values:
+    SIERRA1500_TRANS_ISS: 1478
+  response: 7EA056219411718
+- expected_values:
     SIERRA1500_TRANS_ISS: 2004
   response: 7EA056219411F50

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     SIERRA1500_FLI: 22.35294
   response: 7E80462002F39
+- expected_values:
+    SIERRA1500_FLI: 89.80392
+  response: 7E80462002FE5

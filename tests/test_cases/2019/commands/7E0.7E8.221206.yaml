@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     SIERRA1500_MISFIRES_C1_CUR_7E0: 0
   response: '7E80462120600'
+- expected_values:
+    SIERRA1500_MISFIRES_C1_CUR_7E0: 1
+  response: '7E80462120601'

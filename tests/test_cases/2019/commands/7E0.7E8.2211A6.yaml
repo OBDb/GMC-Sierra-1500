@@ -4,8 +4,5 @@ test_cases:
     SIERRA1500_KNOCK_RETARD: 0
   response: 7E8046211A600
 - expected_values:
-    SIERRA1500_KNOCK_RETARD: 4.4
-  response: 7E8046211A614
-- expected_values:
-    SIERRA1500_KNOCK_RETARD: 5.72
-  response: 7E8046211A61A
+    SIERRA1500_KNOCK_RETARD: 12.1
+  response: 7E8046211A637

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     SIERRA1500_COOLING_FAN_MOTOR_CMD: 9.80392
   response: 7E8046213AF19
+- expected_values:
+    SIERRA1500_COOLING_FAN_MOTOR_CMD: 10.19608
+  response: 7E8046213AF1A

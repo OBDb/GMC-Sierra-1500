@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     SIERRA1500_MIS_HISTORY_1: 0
   response: '7E8056212010000'
+- expected_values:
+    SIERRA1500_MIS_HISTORY_1: 1
+  response: '7E8056212010001'
+- expected_values:
+    SIERRA1500_MIS_HISTORY_1: 2
+  response: '7E8056212010002'
