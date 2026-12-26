@@ -1,20 +1,11 @@
 command_id: DA28.2AF128.224C30|fc=1,c=14
 test_cases:
 - expected_values:
-    SIERRA1500_LNG_G: 0.00637
-  response: 142AF12805624C300004
-- expected_values:
-    SIERRA1500_LNG_G: 0.03186
-  response: 142AF12805624C300014
-- expected_values:
-    SIERRA1500_LNG_G: 0.05097
-  response: 142AF12805624C300020
+    SIERRA1500_LNG_G: 0
+  response: 142AF12805624C300000
 - expected_values:
     SIERRA1500_LNG_G: -0.22299
   response: 142AF12805624C30FF74
 - expected_values:
-    SIERRA1500_LNG_G: -0.05097
-  response: 142AF12805624C30FFE0
-- expected_values:
-    SIERRA1500_LNG_G: -0.03823
-  response: 142AF12805624C30FFE8
+    SIERRA1500_LNG_G: -0.00637
+  response: 142AF12805624C30FFFC

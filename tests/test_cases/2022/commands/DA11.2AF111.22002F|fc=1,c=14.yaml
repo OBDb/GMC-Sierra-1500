@@ -4,5 +4,17 @@ test_cases:
     SIERRA1500_FLI_DA11: 0
   response: 142AF1110462002F00
 - expected_values:
+    SIERRA1500_FLI_DA11: 58.43137
+  response: 142AF1110462002F95
+- expected_values:
+    SIERRA1500_FLI_DA11: 60.78431
+  response: 142AF1110462002F9B
+- expected_values:
+    SIERRA1500_FLI_DA11: 62.35294
+  response: 142AF1110462002F9F
+- expected_values:
+    SIERRA1500_FLI_DA11: 62.7451
+  response: 142AF1110462002FA0
+- expected_values:
     SIERRA1500_FLI_DA11: 68.62745
   response: 142AF1110462002FAF
