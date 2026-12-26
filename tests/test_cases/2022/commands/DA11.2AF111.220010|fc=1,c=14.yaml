@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     SIERRA1500_MAF_DA11: 12.36
   response: 142AF1110562001004D4
+- expected_values:
+    SIERRA1500_MAF_DA11: 17.92
+  response: 142AF111056200100700

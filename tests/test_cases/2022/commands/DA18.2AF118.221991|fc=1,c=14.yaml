@@ -10,6 +10,9 @@ test_cases:
     SIERRA1500_TC_SLIP_VSS: 68.875
   response: 142AF118056219910227
 - expected_values:
+    SIERRA1500_TC_SLIP_VSS: 197.125
+  response: 142AF118056219910629
+- expected_values:
     SIERRA1500_TC_SLIP_VSS: 962.375
   response: 142AF118056219911E13
 - expected_values:

@@ -4,6 +4,9 @@ test_cases:
     SIERRA1500_TFT: 21
   response: 142AF118046219403D
 - expected_values:
+    SIERRA1500_TFT: 35
+  response: 142AF118046219404B
+- expected_values:
     SIERRA1500_TFT: 44
   response: 142AF1180462194054
 - expected_values:
