@@ -1,11 +1,26 @@
 command_id: DA11.2AF111.22005C|fc=1,c=14
 test_cases:
 - expected_values:
+    SIERRA1500_EOT: 59
+  response: 142AF1110462005C63
+- expected_values:
     SIERRA1500_EOT: 64
   response: 142AF1110462005C68
+- expected_values:
+    SIERRA1500_EOT: 66
+  response: 142AF1110462005C6A
 - expected_values:
     SIERRA1500_EOT: 67
   response: 142AF1110462005C6B
 - expected_values:
     SIERRA1500_EOT: 68
   response: 142AF1110462005C6C
+- expected_values:
+    SIERRA1500_EOT: 91
+  response: 142AF1110462005C83
+- expected_values:
+    SIERRA1500_EOT: 93
+  response: 142AF1110462005C85
+- expected_values:
+    SIERRA1500_EOT: 94
+  response: 142AF1110462005C86
