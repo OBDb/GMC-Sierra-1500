@@ -4,6 +4,9 @@ test_cases:
     SIERRA1500_TF_T_FLTED: 20
   response: 142AF1180462295A3C
 - expected_values:
+    SIERRA1500_TF_T_FLTED: 33
+  response: 142AF1180462295A49
+- expected_values:
     SIERRA1500_TF_T_FLTED: 43
   response: 142AF1180462295A53
 - expected_values:

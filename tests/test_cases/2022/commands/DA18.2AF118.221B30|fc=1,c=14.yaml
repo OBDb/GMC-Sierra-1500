@@ -10,6 +10,9 @@ test_cases:
     SIERRA1500_CURRENT_GEAR: 1
   response: 142AF11804621B3004
 - expected_values:
+    SIERRA1500_CURRENT_GEAR: 2
+  response: 142AF11804621B3005
+- expected_values:
     SIERRA1500_CURRENT_GEAR: 9
   response: 142AF11804621B300C
 - expected_values:

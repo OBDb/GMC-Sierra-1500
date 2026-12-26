@@ -13,5 +13,8 @@ test_cases:
     SIERRA1500_FUEL_RATE_DA11: 3.1
   response: 142AF1110562005E003E
 - expected_values:
+    SIERRA1500_FUEL_RATE_DA11: 5.3
+  response: 142AF1110562005E006A
+- expected_values:
     SIERRA1500_FUEL_RATE_DA11: 5.85
   response: 142AF1110562005E0075

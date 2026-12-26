@@ -18,3 +18,6 @@ test_cases:
 - expected_values:
     SIERRA1500_STEER_ANGLE: -10.868
   response: 142AF12805624C2DFE12
+- expected_values:
+    SIERRA1500_STEER_ANGLE: -10.12
+  response: 142AF12805624C2DFE34
