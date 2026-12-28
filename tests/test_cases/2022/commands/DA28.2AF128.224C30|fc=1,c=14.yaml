@@ -4,8 +4,8 @@ test_cases:
     SIERRA1500_LNG_G: 0
   response: 142AF12805624C300000
 - expected_values:
-    SIERRA1500_LNG_G: -0.22299
-  response: 142AF12805624C30FF74
+    SIERRA1500_LNG_G: -0.26122
+  response: 142AF12805624C30FF5C
 - expected_values:
     SIERRA1500_LNG_G: -0.00637
   response: 142AF12805624C30FFFC
